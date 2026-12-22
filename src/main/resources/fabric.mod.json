@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "cleanclient",
+  "version": "${version}",
+  "name": "CleanClient",
+  "description": "A configurable client-side utility and PvP practice client.",
+  "authors": ["CleanClient Team"],
+  "environment": "client",
+  "mixins": ["cleanclient.mixins.json"],
+  "entrypoints": { "client": ["de.cleanclient.CleanClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

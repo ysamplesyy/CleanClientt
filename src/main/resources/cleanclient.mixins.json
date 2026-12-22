@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "de.cleanclient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftAccessor",
+    "DebugRendererMixin",
+    "ItemModelResolverMixin",
+    "ItemInHandRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
